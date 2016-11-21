@@ -1,4 +1,4 @@
-Welcome to the danita wiki!
+# ROUTING
 # config.route
 `(function () {
     'use strict';
@@ -27,3 +27,5 @@ Welcome to the danita wiki!
     }
 
 })();`
+
+`$state.go('main.channels');`
