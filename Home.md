@@ -28,4 +28,4 @@
 
 })();`
 
-`$state.go('main.channels');`
+`$state.go('pets');`
